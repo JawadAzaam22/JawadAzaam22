@@ -53,8 +53,8 @@ Learning platform with live sessions, recorded courses, quizzes, OTP and Google 
 | [Secure File Sharing](https://github.com/JawadAzaam22/file_Sharing_system) | Java | Advanced permission management and audit logging |
 | [E-Learning Microservices](https://github.com/JawadAzaam22/e-learning-microservices) | Java, Spring Boot | Services separated by business capability |
 | [Inventory App](https://github.com/JawadAzaam22/inventory_app) | Flutter, BLoC, sqflite | Offline-first retail management with PDF reports and backup |
-| Dait.io | Flutter | Nutrition consultation platform with real-time chat and health tracking |
-| Syria SolarScope | Python, Streamlit | Rooftop solar output and cost per kWh for 14 governorates (FTL hackathon) |
+| [Dait.io](https://github.com/JawadAzaam22/diet_io_system) | Flutter | Nutrition consultation platform with real-time chat and health tracking |
+| [Syria SolarScope](https://github.com/JawadAzaam22/Syria_SolarScope) | Python, Streamlit | Rooftop solar output and cost per kWh for 14 governorates (FTL hackathon) |
 
 ---
 
